@@ -1,1 +1,1 @@
-Welcome to the St-Elizabeth-Medical-Center wiki!
+1-22-2016 – Received call from Vinti at 315-269-6559 enquiring about availability of a female vent bed. Stated patient would likely be discharged in three weeks. Spoke with Jessica who asked her to fax a referral notice. She stated she will send it when the patient is ready.
